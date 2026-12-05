@@ -2,6 +2,7 @@
 layout: archive
 title: "Publications"
 permalink: /publication/
+redirect_to: /publications/
 author_profile: true
 ---
 
