@@ -5,9 +5,12 @@ permalink: /cv/
 author_profile: true
 redirect_from:
   - /resume
+  - /resume-json
 ---
 
 {% include base_path %}
+
+[Download CV (PDF)]({{ '/files/CV_lw.pdf' | relative_url }})
 
 ## 🏛️ Positions
 * ​**​Postdoctoral Fellow​**​   
