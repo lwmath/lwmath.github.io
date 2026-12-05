@@ -110,16 +110,24 @@ html[data-theme="dark"] #lw-bytopic:checked ~ .lw-pubs-root .lw-pubs-toggle labe
 
 .talk-toggle {
   display: inline-flex;
-  align-items: baseline;
-  gap: 0.15em;
+  align-items: center;
+  gap: 0.3em;
   margin-inline-start: 0.6em;
+  padding: 0.05em 0.55em;
+  border: 1px solid var(--global-dark-border-color);
+  border-color: color-mix(in srgb, currentColor 32%, transparent);
+  border-radius: 999px;
+  background-color: color-mix(in srgb, currentColor 6%, transparent);
+  font-size: 0.82em;
+  font-weight: 600;
   white-space: nowrap;
 }
 
 .talk-details summary:hover .talk-toggle,
+.talk-details summary:focus-visible .talk-toggle,
 .talk-details[open] .talk-toggle {
-  text-decoration: underline;
-  text-underline-offset: 0.15em;
+  border-color: currentColor;
+  background-color: color-mix(in srgb, currentColor 12%, transparent);
 }
 
 .talk-details[open] .talk-toggle span { transform: rotate(90deg); }
@@ -130,7 +138,12 @@ html[data-theme="dark"] #lw-bytopic:checked ~ .lw-pubs-root .lw-pubs-toggle labe
   border-inline-start: 2px solid var(--global-dark-border-color);
 }
 
-.talk-abstract { margin-top: 0.55em; }
+.talk-abstract { margin-top: 0.65em; }
+
+.talk-abstract > strong {
+  display: block;
+  margin-bottom: 0.15em;
+}
 
 #about-upcoming-talks {
   margin-top: 1.8rem;
