@@ -1,0 +1,371 @@
+- title: "Instructor"
+  id: instructor
+  courses:
+    - title: "Fourier Analysis"
+      term: "Fall 2023"
+      anchor: fall-2023
+      primary:
+        label: "Lecture Notes"
+        url: "/Teaching/23Fall/fourier.pdf"
+      materials:
+        - title: "Lectures"
+          links:
+            - label: "Lecture 1"
+              url: "/Teaching/23Fall/Fourier0905.pdf"
+            - label: "Lecture 2"
+              url: "/Teaching/23Fall/Fourier0908.pdf"
+
+    - title: "Metric Spaces"
+      term: "Summer 2023"
+      anchor: summer-2023
+      primary:
+        label: "Lecture Notes"
+        url: "/Teaching/23Fall/Metric_Spaces.pdf"
+      materials:
+        - title: "Lectures"
+          links:
+            - label: "Lecture 1"
+              url: "/Teaching/23Fall/metric0803.pdf"
+            - label: "Lecture 2"
+              url: "/Teaching/23Fall/metric0804.pdf"
+            - label: "Lecture 3"
+              url: "/Teaching/23Fall/metric0807.pdf"
+            - label: "Lecture 4"
+              url: "/Teaching/23Fall/metric0808.pdf"
+            - label: "Lecture 5"
+              url: "/Teaching/23Fall/metric0809.pdf"
+            - label: "Lecture 6"
+              url: "/Teaching/23Fall/metric0810.pdf"
+            - label: "Lecture 7"
+              url: "/Teaching/23Fall/metric0813.pdf"
+
+    - title: "Geometry of Surfaces"
+      term: "Spring 2023"
+      anchor: spring-2023
+      materials:
+        - title: "Lectures"
+          links:
+            - label: "Lecture 1"
+              url: "/Teaching/23Spring/geometry0118.pdf"
+            - label: "Lecture 2"
+              url: "/Teaching/23Spring/geometry0201.pdf"
+            - label: "Lecture 3"
+              url: "/Teaching/23Spring/geometry0208.pdf"
+            - label: "Lecture 4"
+              url: "/Teaching/23Spring/geometry0215.pdf"
+            - label: "Lecture 5"
+              url: "/Teaching/23Spring/geometry0222.pdf"
+            - label: "Lecture 6"
+              url: "/Teaching/23Spring/geometry0301.pdf"
+            - label: "Lecture 7"
+              url: "/Teaching/23Spring/geometry0308.pdf"
+            - label: "Lecture 8"
+              url: "/Teaching/23Spring/geometry0315.pdf"
+        - title: "Exercises"
+          links:
+            - label: "Homework"
+              url: "/Teaching/23Spring/Homework.pdf"
+
+    - title: "Groups and Symmetries"
+      term: "Spring 2023"
+      primary:
+        label: "Lecture Notes"
+        url: "/Teaching/23Spring/Groups_and_Symmetries.pdf"
+      materials:
+        - title: "Lectures"
+          links:
+            - label: "Lecture 1"
+              url: "/Teaching/23Spring/groups0310.pdf"
+            - label: "Lecture 2"
+              url: "/Teaching/23Spring/groups0311.pdf"
+            - label: "Lecture 3"
+              url: "/Teaching/23Spring/groups0318.pdf"
+            - label: "Lecture 4"
+              url: "/Teaching/23Spring/groups0319.pdf"
+            - label: "Lecture 5"
+              url: "/Teaching/23Spring/groups0325.pdf"
+            - label: "Lecture 6"
+              url: "/Teaching/23Spring/groups0326.pdf"
+            - label: "Lecture 7"
+              url: "/Teaching/23Spring/groups0401.pdf"
+            - label: "Lecture 8"
+              url: "/Teaching/23Spring/groups0402.pdf"
+            - label: "Lecture 9"
+              url: "/Teaching/23Spring/groups0408.pdf"
+
+- title: "Teaching Assistant"
+  id: teaching-assistant
+  courses:
+    - title: "Summer School on Differential Geometry"
+      term: "Summer 2024"
+      anchor: summer-2024
+      primary:
+        label: "Website"
+        url: "https://bicmr.pku.edu.cn/content/show/17-3335.html?catid=KiQhKyYs"
+      materials:
+        - title: "Exams"
+          links:
+            - label: "Comp.Geom."
+              url: "/Teaching/24Spring/CGexam.pdf"
+            - label: "Riem.Geom."
+              url: "/Teaching/24Spring/RGexam.pdf"
+            - label: "Elliptic PDE"
+              url: "/Teaching/24Spring/PDEexam.pdf"
+
+    - title: "Advanced Math B"
+      term: "Spring 2024"
+      anchor: spring-2024
+      materials:
+        - title: "Lectures"
+          links:
+            - label: "Lecture 1"
+              url: "/Teaching/24Spring/B_0331.pdf"
+            - label: "Lecture 2"
+              url: "/Teaching/24Spring/B_0413.pdf"
+            - label: "Lecture 3"
+              url: "/Teaching/24Spring/B_0428.pdf"
+            - label: "Lecture 4"
+              url: "/Teaching/24Spring/B_0512.pdf"
+            - label: "Lecture 5"
+              url: "/Teaching/24Spring/B_0526.pdf"
+            - label: "Lecture 6"
+              url: "/Teaching/24Spring/B_0609.pdf"
+        - title: "Exams"
+          links:
+            - label: "Mid24"
+              url: "/Teaching/24Spring/B_Mid.pdf"
+            - label: "Final24"
+              url: "/Teaching/24Spring/B_Final.pdf"
+            - label: "A-Final24"
+              url: "/Teaching/24Spring/A_Final.pdf"
+
+    - title: "Mathematical Analysis III"
+      term: "Fall 2023"
+      anchor: fall-2023-1
+      materials:
+        - title: "Lectures"
+          links:
+            - label: "Lecture 1"
+              url: "/Teaching/23Fall/MA0921.pdf"
+            - label: "Lecture 2"
+              url: "/Teaching/23Fall/MA1019.pdf"
+            - label: "Lecture 3"
+              url: "/Teaching/23Fall/MA1102.pdf"
+            - label: "Lecture 4"
+              url: "/Teaching/23Fall/MA1116.pdf"
+            - label: "Lecture 5"
+              url: "/Teaching/23Fall/MA1130.pdf"
+            - label: "Lecture 6"
+              url: "/Teaching/23Fall/MA1214.pdf"
+            - label: "Lecture 7"
+              url: "/Teaching/23Fall/MA1228.pdf"
+        - title: "Exams"
+          links:
+            - label: "Midterms"
+              url: "/Teaching/23Fall/MA_Midterm_III.pdf"
+            - label: "Final"
+              url: "/Teaching/23Fall/MA_Final_III.pdf"
+
+    - title: "Advanced Math B"
+      term: "Fall 2023"
+      materials:
+        - title: "Lectures"
+          links:
+            - label: "Lecture 1"
+              url: "/Teaching/23Fall/B_1028.pdf"
+            - label: "Lecture 2"
+              url: "/Teaching/23Fall/B_1104.pdf"
+            - label: "Lecture 3"
+              url: "/Teaching/23Fall/B_1111.pdf"
+            - label: "Lecture 4"
+              url: "/Teaching/23Fall/B_1125.pdf"
+            - label: "Lecture 5"
+              url: "/Teaching/23Fall/B_1209.pdf"
+            - label: "Lecture 6"
+              url: "/Teaching/23Fall/B_1223.pdf"
+        - title: "Exams"
+          links:
+            - label: "Mid21"
+              url: "/Teaching/23Fall/Mid21.pdf"
+            - label: "Mid22"
+              url: "/Teaching/23Fall/Mid22.pdf"
+            - label: "Mid23"
+              url: "/Teaching/23Fall/Mid23.pdf"
+            - label: "A-Mid23"
+              url: "/Teaching/23Fall/A_Mid.pdf"
+            - label: "Mid24"
+              url: "/Teaching/23Fall/Mid24.pdf"
+            - label: "Final20"
+              url: "/Teaching/23Fall/Final20.pdf"
+            - label: "Final21"
+              url: "/Teaching/23Fall/Final21.pdf"
+            - label: "Final22"
+              url: "/Teaching/23Fall/Final22.pdf"
+            - label: "Final23"
+              url: "/Teaching/23Fall/Final23.pdf"
+            - label: "A-Final23"
+              url: "/Teaching/23Fall/A_Final.pdf"
+
+    - title: "Summer School on Differential Geometry"
+      term: "Summer 2023"
+      anchor: summer-2023-1
+      primary:
+        label: "Website"
+        url: "https://bicmr.pku.edu.cn/content/show/17-2962.html?catid=KiQhKyYs"
+      materials:
+        - title: "Exams"
+          links:
+            - label: "Comp.Geom."
+              url: "/Teaching/23Fall/CGexam.pdf"
+            - label: "Riem.Geom."
+              url: "/Teaching/23Fall/RGexam.pdf"
+            - label: "Elliptic PDE"
+              url: "/Teaching/23Fall/Solu_2nd_pde.pdf"
+
+    - title: "Mathematical Analysis II"
+      term: "Spring 2023"
+      anchor: spring-2023-1
+      materials:
+        - title: "Exercises"
+          links:
+            - label: "Exercise"
+              url: "/files/exercise2.pdf"
+        - title: "Exams"
+          links:
+            - label: "Midterms"
+              url: "/Teaching/23Spring/MA-mid-II.pdf"
+            - label: "Final"
+              url: "/Teaching/23Spring/MA_final_II.pdf"
+            - label: "Final24"
+              url: "/Teaching/24Spring/MA-Final.pdf"
+        - title: "Supplementary material"
+          links:
+            - label: "Ellip. Int."
+              url: "/files/elli-int.pdf"
+            - label: "WAT"
+              url: "/files/WAT.pdf"
+            - label: "Fourier Series"
+              url: "/Teaching/23Spring/Fourier_series_integrals.pdf"
+
+    - title: "Advanced Math B"
+      term: "Spring 2023"
+      materials:
+        - title: "Lectures"
+          links:
+            - label: "Lecture 1"
+              url: "/Teaching/23Spring/B_0326.pdf"
+            - label: "Lecture 2"
+              url: "/Teaching/23Spring/B_0409.pdf"
+            - label: "Lecture 4"
+              url: "/Teaching/23Spring/B_0514.pdf"
+            - label: "Lecture 5"
+              url: "/Teaching/23Spring/B_0528.pdf"
+            - label: "Lecture 6"
+              url: "/Teaching/23Spring/B_0611.pdf"
+        - title: "Exercises"
+          links:
+            - label: "Example"
+              url: "/Teaching/23Spring/Cauchy's_example.pdf"
+        - title: "Exams"
+          links:
+            - label: "B-Final"
+              url: "/Teaching/23Spring/B-Final.pdf"
+            - label: "Final21"
+              url: "/Teaching/23Spring/21-Final.pdf"
+            - label: "Mid22"
+              url: "/files/Adv.Math.B_mid.pdf"
+            - label: "Final22"
+              url: "/files/advmathb.pdf"
+            - label: "Mid23"
+              url: "/Teaching/23Spring/Math-B-mid.pdf"
+            - label: "Final23"
+              url: "/Teaching/23Spring/23-final.pdf"
+
+    - title: "Mathematical Analysis I"
+      term: "Fall 2022"
+      anchor: fall-2022
+      materials:
+        - title: "Exercises"
+          links:
+            - label: "Exercise"
+              url: "/files/exercise.pdf"
+        - title: "Exams"
+          links:
+            - label: "Midterms"
+              url: "/files/MA_mid_22-23_fall.pdf"
+            - label: "Final"
+              url: "/files/MA_Final_exam.pdf"
+
+    - title: "Summer School on Differential Geometry"
+      term: "Summer 2022"
+      anchor: summer-2022
+      primary:
+        label: "Website"
+        url: "https://bicmr.pku.edu.cn/content/show/17-2756.html?catid=KiQhKyYs"
+      materials:
+        - title: "Supplementary material"
+          links:
+            - label: "Comp.Geom."
+              url: "/files/22summer_ComplexGeometry.pdf"
+            - label: "Riem.Geom."
+              url: "/files/22summer_RiemGeometry.pdf"
+            - label: "Elliptic PDE"
+              url: "/files/22summer_PDE.pdf"
+
+    - title: "Arithmetic of Elliptic Curves"
+      term: "Spring 2022"
+      anchor: spring-2022
+      primary:
+        label: "Files"
+        url: "https://www.alipan.com/s/mvNExZUBrWV"
+
+    - title: "Diophantine Approximation"
+      term: "Spring 2022"
+      primary:
+        label: "Files"
+        url: "https://www.alipan.com/s/x1piR7BLPrX"
+
+    - title: "Mathematical Analysis I"
+      term: "Fall 2021"
+      anchor: fall-2021
+      materials:
+        - title: "Exercises"
+          links:
+            - label: "Exercise"
+              url: "/files/xitike.pdf"
+        - title: "Exams"
+          links:
+            - label: "Midterms"
+              url: "/files/MA_mid.pdf"
+            - label: "Final"
+              url: "/files/MA_final.pdf"
+            - label: "Mid2021"
+              url: "/files/Math_Anal.pdf"
+
+    - title: "Functional Analysis"
+      term: "Spring 2021"
+      anchor: spring-2021
+      materials:
+        - title: "Exams"
+          links:
+            - label: "Midterms"
+              url: "/files/FA-mid-exam.pdf"
+            - label: "Final"
+              url: "/files/FA-final-exam.pdf"
+
+    - title: "Advanced Math C"
+      term: "Fall 2020"
+      anchor: fall-2020
+      materials:
+        - title: "Exams"
+          links:
+            - label: "Final"
+              url: "/files/Final_exam.pdf"
+            - label: "Mid21"
+              url: "/files/mid2021.pdf"
+            - label: "Mid22"
+              url: "/files/Adv_math_2.pdf"
+            - label: "Mid24"
+              url: "/Teaching/23Fall/C_Mid24.pdf"
+            - label: "Final23"
+              url: "/files/22-23-C.pdf"

@@ -194,3 +194,68 @@ html[data-theme="dark"] #lw-bytopic:checked ~ .lw-pubs-root .lw-pubs-toggle labe
   margin-top: 0;
   margin-bottom: 0.5rem;
 }
+
+/* Teaching course list */
+.teaching-jump,
+.teaching-course-heading {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.25em 1em;
+}
+
+.teaching-jump { margin-bottom: 1.5em; }
+
+.teaching-role h2[id],
+.teaching-course[id] {
+  scroll-margin-top: 85px;
+}
+
+.teaching-course {
+  padding: 0.8em 0;
+  border-bottom: 1px solid var(--global-border-color);
+}
+
+.teaching-course-heading h3 {
+  margin: 0;
+  font-size: 1.05em;
+}
+
+.teaching-term,
+.teaching-primary,
+.teaching-materials {
+  font-size: 0.9em;
+}
+
+.teaching-primary {
+  display: inline-block;
+  margin-top: 0.2em;
+}
+
+.teaching-materials { margin-top: 0.3em; }
+
+.teaching-materials summary {
+  width: fit-content;
+  cursor: pointer;
+}
+
+.teaching-materials summary:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
+.teaching-material-group h4 {
+  margin: 0.65em 0 0.2em;
+  font-size: 1em;
+}
+
+.teaching-material-group ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2em 1em;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.teaching-material-group li { margin: 0; }

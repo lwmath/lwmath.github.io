@@ -12,7 +12,7 @@ This repository contains the Jekyll source for my academic homepage, including p
 | Publications | [`_data/publications.yml`](_data/publications.yml) |
 | Talks | [`_data/talks.yml`](_data/talks.yml) |
 | CV | [`_pages/cv.md`](_pages/cv.md) and [`files/CV_lw.pdf`](files/CV_lw.pdf) |
-| Teaching | [`_pages/teaching.md`](_pages/teaching.md) and [`Teaching/`](Teaching/) |
+| Teaching | [`_data/teaching.yml`](_data/teaching.yml) and [`Teaching/`](Teaching/) |
 | Study notes | [`_pages/notes.md`](_pages/notes.md) and [`files/`](files/) |
 | Main navigation and sitemap | [`_data/navigation.yml`](_data/navigation.yml) |
 | Author profile and site settings | [`_config.yml`](_config.yml) |
