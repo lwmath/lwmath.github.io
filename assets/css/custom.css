@@ -79,18 +79,17 @@ html[data-theme="dark"] #lw-bytopic:checked ~ .lw-pubs-root .lw-pubs-toggle labe
    ================================================== */
 
 .talk-item {
-  margin-bottom: 1.1rem;
+  margin-bottom: 0.9rem;
   line-height: 1.45;
 }
 
-.talk-overview {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  align-items: baseline;
-  gap: 0.12em 0.6em;
-}
+.talk-overview { display: block; }
 
-.talk-title { grid-column: 1 / -1; }
+.talk-title {
+  display: block;
+  line-height: 1.35;
+  margin-bottom: 0.1em;
+}
 
 .talk-meta,
 .talk-toggle,
@@ -110,15 +109,17 @@ html[data-theme="dark"] #lw-bytopic:checked ~ .lw-pubs-root .lw-pubs-toggle labe
 }
 
 .talk-toggle {
-  border: 1px solid var(--global-dark-border-color);
-  border-radius: 4px;
-  padding: 0.05em 0.4em;
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.15em;
+  margin-inline-start: 0.6em;
   white-space: nowrap;
 }
 
-.talk-toggle span {
-  display: inline-block;
-  margin-left: 0.1em;
+.talk-details summary:hover .talk-toggle,
+.talk-details[open] .talk-toggle {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
 }
 
 .talk-details[open] .talk-toggle span { transform: rotate(90deg); }

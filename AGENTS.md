@@ -258,7 +258,7 @@ This avoids interference between Kramdown and mathematical LaTeX.
 
 ## 4. Talk display
 
-Use the shared `_includes/talk-item.html` template on the homepage and in the Talks archive. Show the title, dates, and city/country in the compact view. Use a single native `<details>` for the event, institution, optional note, and abstract, with the abstract after the event information.
+Use the shared `_includes/talk-item.html` template on the homepage and in the Talks archive. Show the title, dates, and city/country in the compact view. When the note is `Online`, display `(Online)` after the location. Use a single native `<details>` for the event, institution, other optional notes, and abstract, with the abstract after the event information.
 
 For a talk whose title is `TBA`, display the event name in the compact view and flag the pending title inside Details. Keep the original data in `_data/talks.yml`.
 

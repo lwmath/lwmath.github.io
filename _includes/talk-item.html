@@ -41,16 +41,22 @@
   {% assign title_pending = true %}
 {% endif %}
 
+{% assign note_kind = talk.note | default: "" | strip | downcase %}
+{% assign show_note = false %}
+{% if note_kind != "" and note_kind != "online" %}
+  {% assign show_note = true %}
+{% endif %}
+
 {% capture overview %}
   <strong class="talk-title">{{ display_title }}</strong>
-  <span class="talk-meta">{{ talk_date | strip }}{% if talk.location %} · {{ talk.location }}{% endif %}</span>
+  <span class="talk-meta">{{ talk_date | strip }}{% if talk.location %} · {{ talk.location }}{% if note_kind == "online" %} (Online){% endif %}{% elsif note_kind == "online" %} · Online{% endif %}</span>
 {% endcapture %}
 
 <li class="talk-item"
     data-date="{{ talk.date }}"
     data-end-date="{{ talk.end_date | default: talk.date }}"
     data-category="{{ talk.category }}">
-  {% if talk.event or talk.institution or talk.note or talk.abstract %}
+  {% if talk.event or talk.institution or show_note or talk.abstract %}
     <details class="talk-details">
       <summary class="talk-overview">
         {{ overview }}
@@ -61,7 +67,7 @@
         {% if talk.event and title_pending == false %}<div><em>{{ talk.event }}</em></div>{% endif %}
         {% if talk.institution %}<div>{{ talk.institution }}</div>{% endif %}
         {% if title_pending %}<div>Talk title to be announced.</div>{% endif %}
-        {% if talk.note %}<div>{{ talk.note }}</div>{% endif %}
+        {% if show_note %}<div>{{ talk.note }}</div>{% endif %}
 
         {% if talk.abstract %}
           <div class="talk-abstract">
