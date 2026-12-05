@@ -1,5 +1,4 @@
 {%- capture publication_authors -%}{% for author in include.pub.authors %}{% if author.url %}<a href="{{ author.url }}" target="_blank" rel="noopener">{{ author.name }}</a>{% else %}{{ author.name }}{% endif %}{% unless forloop.last %}{% if forloop.rindex == 2 %}{% if include.pub.authors.size == 2 %} and {% else %}, and {% endif %}{% else %}, {% endif %}{% endunless %}{% endfor %}{%- endcapture -%}
-{% if include.bibliography %}
 <li class="publication-entry">
   <strong class="publication-title">{{ include.pub.title }}</strong>
   <div class="publication-details">
@@ -18,18 +17,3 @@
     </div>
   {% endif %}
 </li>
-{% else %}
-<li>
-  <strong>{{ include.pub.title }}</strong>{% if include.pub.authors %} (with {{ publication_authors }}){% endif %}.
-  {{ include.pub.citation }}
-  {% if include.pub.doi %}
-    [<a href="{{ include.pub.doi }}" target="_blank" rel="noopener">doi</a>]
-  {% endif %}
-  {% if include.pub.pdf %}
-    [<a href="{{ include.pub.pdf | relative_url }}" target="_blank" rel="noopener">PDF</a>]
-  {% endif %}
-  {% if include.pub.arxiv %}
-    [<a href="{{ include.pub.arxiv }}" target="_blank" rel="noopener">arXiv</a>]
-  {% endif %}
-</li>
-{% endif %}

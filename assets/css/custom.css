@@ -54,7 +54,7 @@ html[data-theme="dark"] #lw-bytopic:checked ~ .lw-pubs-root .lw-pubs-toggle labe
   padding-inline-start: 1.4em;
 }
 
-.lw-pubs-panels .publication-entry {
+.publication-entry {
   margin-bottom: 0.95em;
   line-height: 1.42;
 }
