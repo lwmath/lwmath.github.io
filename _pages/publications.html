@@ -16,17 +16,17 @@ author_profile: true
 
 <div class="lw-pubs-root">
   <div class="lw-pubs-wrap">
-    <div class="lw-pubs-toggle" role="tablist" aria-label="Show publications">
-      <label for="lw-bytime" role="tab" aria-controls="lw-time-panel">Sort by time</label>
-      <label for="lw-bytopic" role="tab" aria-controls="lw-topic-panel">Sort by research topic</label>
+    <div class="lw-pubs-toggle">
+      <label id="lw-time-label" for="lw-bytime">Sort by time</label>
+      <label id="lw-topic-label" for="lw-bytopic">Sort by research topic</label>
     </div>
 
     <div class="lw-pubs-panels">
-      <div id="lw-time-panel" class="lw-pubs-panel lw-time-panel" role="region" aria-labelledby="lw-bytime">
+      <div id="lw-time-panel" class="lw-pubs-panel lw-time-panel" role="region" aria-labelledby="lw-time-label">
         {% include pubs-by-time.html %}
       </div>
 
-      <div id="lw-topic-panel" class="lw-pubs-panel lw-topic-panel" role="region" aria-labelledby="lw-bytopic">
+      <div id="lw-topic-panel" class="lw-pubs-panel lw-topic-panel" role="region" aria-labelledby="lw-topic-label">
         {% include pubs-by-topic.html %}
       </div>
     </div>

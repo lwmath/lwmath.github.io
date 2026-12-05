@@ -32,6 +32,17 @@
   box-shadow: 0 1px 4px rgba(0,0,0,0.06);
 }
 
+html[data-theme="dark"] #lw-bytime:checked ~ .lw-pubs-wrap .lw-pubs-toggle label[for="lw-bytime"],
+html[data-theme="dark"] #lw-bytopic:checked ~ .lw-pubs-wrap .lw-pubs-toggle label[for="lw-bytopic"] {
+  background: #2b424f;
+}
+
+#lw-bytime:focus-visible ~ .lw-pubs-wrap .lw-pubs-toggle label[for="lw-bytime"],
+#lw-bytopic:focus-visible ~ .lw-pubs-wrap .lw-pubs-toggle label[for="lw-bytopic"] {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
 /* panels hidden by default */
 .lw-pubs-panel { display: none; }
 
