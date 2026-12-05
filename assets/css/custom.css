@@ -43,34 +43,34 @@ html[data-theme="dark"] #lw-bytopic:checked ~ .lw-pubs-root .lw-pubs-toggle labe
   outline-offset: 3px;
 }
 
-/* typography and spacing tuned to common Jekyll themes */
-.lw-pubs-panels h3 { margin: 12px 0 6px; font-size: 1rem; }
-.lw-pubs-panels ul { margin: 0 0 14px 1.05em; padding: 0; }
-.lw-pubs-panels li { margin-bottom: 8px; font-size: 0.98rem; }
-
-/* make it responsive: small screens stack labels */
 @media (max-width: 520px) {
   .lw-pubs-toggle { gap: 6px; flex-wrap: wrap; }
   .lw-pubs-toggle label { padding: 8px 10px; font-size: 0.92rem; }
 }
 
-/* make ordered lists in the publications panels match previous spacing/typography */
 .lw-pubs-panels ol,
 .lw-pubs-panels ul {
-  margin: 0 0 14px 1.05em;
-  padding: 0;
+  margin: 0 0 1em;
+  padding-inline-start: 1.4em;
 }
 
-.lw-pubs-panels li {
-  margin-bottom: 8px;
-  font-size: 0.98rem;
-  line-height: 1.35;
+.lw-pubs-panels .publication-entry {
+  margin-bottom: 0.95em;
+  line-height: 1.42;
 }
 
-/* small responsive tweak */
-@media (max-width:520px) {
-  .lw-pubs-panels ol,
-  .lw-pubs-panels ul { margin-left: 1.0em; }
+.publication-title { display: block; }
+
+.publication-details,
+.publication-links {
+  margin-top: 0.15em;
+  font-size: 0.9em;
+}
+
+.publication-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.15em 0.85em;
 }
 
 

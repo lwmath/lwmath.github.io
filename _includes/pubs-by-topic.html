@@ -6,7 +6,7 @@
   <ul>
     {% for pub in site.data.publications.items %}
       {% if pub.topic == topic.key %}
-        {% include publication-item.html pub=pub %}
+        {% include publication-item.html pub=pub bibliography=true %}
       {% endif %}
     {% endfor %}
   </ul>
