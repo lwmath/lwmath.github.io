@@ -1,6 +1,6 @@
 ---
 permalink: /
-title: "Welcome to my academic personal websites"
+title: "Academic Homepage"
 author_profile: true
 redirect_from: 
   - /about/
@@ -13,13 +13,11 @@ redirect_from:
 
 Currently, I am a postdoctoral researcher at Bocconi University in Milan, Italy, working under the supervision of Prof. [Antonio De Rosa](https://dec.unibocconi.eu/people/antonio-de-rosa).
 
-I received my Ph.D. in Mathematics from the School of Mathematical Sciences, Peking University, under the supervision of Prof. [Bin Zhou](https://www.math.pku.edu.cn/jsdw/js_20180628175159671361/z_20180628175159671361/70482.htm). My doctoral dissertation, titled *Monge-Ampère type fourth-order equations and applications*, was successfully defended on May 16, 2025.
+I received my Ph.D. in mathematics from the School of Mathematical Sciences at Peking University, under the supervision of Prof. [Bin Zhou](https://www.math.pku.edu.cn/jsdw/js_20180628175159671361/z_20180628175159671361/70482.htm). My doctoral dissertation, titled *Monge-Ampère type fourth-order equations and applications*, was successfully defended on May 16, 2025.
 
 My research interests lie primarily in **geometric analysis** and **nonlinear PDEs**.
 
-You can find me at **Room 4-A2-FM02, via Roentgen 1 building**.<br> 
-Feel free to reach out to me via email at <ling.wang@unibocconi.it> & <lwmath@foxmail.com>. <br>
-I'm always open to communication and collaboration!
+My office is **Room 4-A2-FM02, Via Roentgen 1**. You can contact me at <ling.wang@unibocconi.it> or <lwmath@foxmail.com>.
 
 This is my [CV](/files/CV_lw.pdf) (August 2026).
 
