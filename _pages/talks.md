@@ -5,44 +5,6 @@ permalink: /talks/
 author_profile: true
 ---
 
-
-<style>
-
-.talk-item {
-  margin-bottom: 1.15rem;
-  line-height: 1.5;
-}
-
-.talk-title {
-  margin-bottom: 0.12rem;
-  line-height: 1.4;
-}
-
-.talk-details {
-  line-height: 1.55;
-}
-
-#talks-dynamic section {
-  margin-bottom: 2.5rem;
-}
-
-#talks-dynamic section > h2 {
-  margin-top: 1.8rem;
-  margin-bottom: 1.2rem;
-}
-
-
-@media (max-width: 600px) {
-
-  .talk-item {
-    margin-bottom: 1rem;
-  }
-
-}
-
-</style>
-
-
 <div id="talks-fallback">
 
   {% assign sorted_talks = site.data.talks | sort: "date" | reverse %}

@@ -34,35 +34,44 @@
 
 {% endcapture %}
 
+{% assign display_title = talk.title %}
+{% assign title_pending = false %}
+{% if talk.title == "TBA" and talk.event %}
+  {% assign display_title = talk.event %}
+  {% assign title_pending = true %}
+{% endif %}
+
+{% capture overview %}
+  <strong class="talk-title">{{ display_title }}</strong>
+  <span class="talk-meta">{{ talk_date | strip }}{% if talk.location %} · {{ talk.location }}{% endif %}</span>
+{% endcapture %}
 
 <li class="talk-item"
     data-date="{{ talk.date }}"
     data-end-date="{{ talk.end_date | default: talk.date }}"
     data-category="{{ talk.category }}">
+  {% if talk.event or talk.institution or talk.note or talk.abstract %}
+    <details class="talk-details">
+      <summary class="talk-overview">
+        {{ overview }}
+        <span class="talk-toggle">Details <span aria-hidden="true">▸</span></span>
+      </summary>
 
-  <div class="talk-title">
-    <strong>{{ talk.title }}</strong>
-  </div>
+      <div class="talk-details-content">
+        {% if talk.event and title_pending == false %}<div><em>{{ talk.event }}</em></div>{% endif %}
+        {% if talk.institution %}<div>{{ talk.institution }}</div>{% endif %}
+        {% if title_pending %}<div>Talk title to be announced.</div>{% endif %}
+        {% if talk.note %}<div>{{ talk.note }}</div>{% endif %}
 
-  <div class="talk-details">
-
-    <em>{{ talk.event }}</em>,
-    {{ talk.institution }}{% if talk.location %},
-    {{ talk.location }}{% endif %}
-    — {{ talk_date | strip }}{% if talk.note %}. ({{ talk.note }}){% endif %}
-
-    {% if talk.abstract %}
-      <details class="talk-abstract-inline">
-
-        <summary>Abstract</summary>
-
-        <div class="talk-abstract-content">
-          {{ talk.abstract }}
-        </div>
-
-      </details>
-    {% endif %}
-
-  </div>
-
+        {% if talk.abstract %}
+          <div class="talk-abstract">
+            <strong>Abstract</strong>
+            <div>{{ talk.abstract }}</div>
+          </div>
+        {% endif %}
+      </div>
+    </details>
+  {% else %}
+    <div class="talk-overview">{{ overview }}</div>
+  {% endif %}
 </li>

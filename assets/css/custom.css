@@ -79,121 +79,72 @@ html[data-theme="dark"] #lw-bytopic:checked ~ .lw-pubs-root .lw-pubs-toggle labe
    ================================================== */
 
 .talk-item {
-  margin-bottom: 1.15rem;
-  line-height: 1.5;
+  margin-bottom: 1.1rem;
+  line-height: 1.45;
 }
 
-.talk-title {
-  margin-bottom: 0.12rem;
-  line-height: 1.4;
+.talk-overview {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: baseline;
+  gap: 0.12em 0.6em;
 }
 
-.talk-details {
-  line-height: 1.55;
+.talk-title { grid-column: 1 / -1; }
+
+.talk-meta,
+.talk-toggle,
+.talk-details-content { font-size: 0.9em; }
+
+.talk-details summary {
+  list-style: none;
+  cursor: pointer;
 }
 
+.talk-details summary::-webkit-details-marker { display: none; }
 
-/* Year grouping on the Talks archive page */
-
-.talk-year-group {
-  margin-top: 1.3rem;
-  margin-bottom: 2rem;
+.talk-details summary:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+  border-radius: 2px;
 }
 
-.talk-year {
-  margin-top: 0;
-  margin-bottom: 0.85rem;
-  padding-bottom: 0.25rem;
-  font-size: 1.08em;
-  font-weight: 600;
-  border-bottom: 1px solid rgba(0, 0, 0, 0.12);
+.talk-toggle {
+  border: 1px solid var(--global-dark-border-color);
+  border-radius: 4px;
+  padding: 0.05em 0.4em;
+  white-space: nowrap;
 }
 
-.talk-year-list {
-  margin-top: 0;
-  margin-bottom: 0;
+.talk-toggle span {
+  display: inline-block;
+  margin-left: 0.1em;
 }
 
+.talk-details[open] .talk-toggle span { transform: rotate(90deg); }
 
-/* Upcoming Talks on the homepage */
+.talk-details-content {
+  margin-top: 0.45em;
+  padding-inline-start: 0.7em;
+  border-inline-start: 2px solid var(--global-dark-border-color);
+}
+
+.talk-abstract { margin-top: 0.55em; }
 
 #about-upcoming-talks {
   margin-top: 1.8rem;
   margin-bottom: 2rem;
 }
 
-#about-upcoming-talks-list {
-  margin-top: 0.8rem;
+#about-upcoming-talks-list { margin-top: 0.8rem; }
+
+#talks-dynamic section { margin-bottom: 2.5rem; }
+
+#talks-dynamic section > h2 {
+  margin-top: 1.8rem;
+  margin-bottom: 1.2rem;
 }
 
-
-@media (max-width: 600px) {
-  .talk-item {
-    margin-bottom: 1rem;
-  }
-
-  .talk-year-group {
-    margin-bottom: 1.6rem;
-  }
-}
-
-/* ==================================================
-   Talk abstracts
-   ================================================== */
-
-.talk-abstract-inline {
-  display: inline;
-  margin-left: 0.35rem;
-}
-
-.talk-abstract-inline summary {
-  display: inline-block;
-  padding: 0.08rem 0.42rem;
-  border: 1px solid rgba(0, 0, 0, 0.18);
-  border-radius: 4px;
-  cursor: pointer;
-  font-size: 0.78em;
-  line-height: 1.35;
-  color: inherit;
-  background: transparent;
-  user-select: none;
-  vertical-align: baseline;
-}
-
-.talk-abstract-inline summary::-webkit-details-marker {
-  display: none;
-}
-
-.talk-abstract-inline summary::marker {
-  content: "";
-}
-
-.talk-abstract-inline summary::before {
-  content: "▸ ";
-}
-
-.talk-abstract-inline[open] summary::before {
-  content: "▾ ";
-}
-
-.talk-abstract-inline summary:hover {
-  background: rgba(0, 0, 0, 0.04);
-}
-
-.talk-abstract-content {
-  display: block;
-  margin-top: 0.55rem;
-  margin-bottom: 0.25rem;
-  padding-left: 0.75rem;
-  border-left: 2px solid rgba(0, 0, 0, 0.12);
-  font-size: 0.94em;
-  line-height: 1.55;
-}
-
-.talk-abstract-content p {
-  margin-top: 0;
-  margin-bottom: 0.5rem;
-}
 
 /* Teaching course list */
 .teaching-jump,

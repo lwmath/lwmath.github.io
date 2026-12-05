@@ -256,40 +256,13 @@ unless there is a specific reason to restore Markdown processing.
 
 This avoids interference between Kramdown and mathematical LaTeX.
 
-## 4. Abstract toggle UI
+## 4. Talk display
 
-Talk abstracts should be collapsible.
+Use the shared `_includes/talk-item.html` template on the homepage and in the Talks archive. Show the title, dates, and city/country in the compact view. Use a single native `<details>` for the event, institution, optional note, and abstract, with the abstract after the event information.
 
-Preferred layout for future implementation:
+For a talk whose title is `TBA`, display the event name in the compact view and flag the pending title inside Details. Keep the original data in `_data/talks.yml`.
 
-```text
-Talk title   ▸ Abstract
-Event, Institution, Location — Date
-```
-
-When expanded:
-
-```text
-Talk title   ▾ Abstract
-Event, Institution, Location — Date
-
-│ Abstract text...
-```
-
-The Abstract control belongs semantically with the talk title.
-
-The abstract body should remain below the metadata, so a long abstract does not separate the title from the event/date information.
-
-If implementing this interaction with JavaScript:
-
-- do not use fixed IDs for individual talks
-- use classes and the nearest `.talk-item`
-- make the interaction work for cloned talk nodes
-- preserve accessibility with `aria-expanded`
-- make the control keyboard accessible
-- do not require external JavaScript libraries
-
-The About page clones `.talk-item` nodes into Upcoming Talks, so code must continue to work after cloning.
+Keep the control keyboard accessible. Because both views clone talk nodes, avoid fixed IDs and individual event listeners on the talk items.
 
 ## 5. Upcoming Talks behavior
 
