@@ -177,7 +177,8 @@
   min-width: 250px;
   background: var(--global-bg-color);
 
-  a {
+  a,
+  #theme-toggle > button {
     display: block;
     margin: 0 1rem;
     padding: 0.5rem 0;
@@ -189,7 +190,7 @@
     }
   }
 
-  button {
+  > .greedy-nav__toggle {
     position: absolute;
     height: 2.5rem;
     right: 0;
@@ -200,6 +201,12 @@
     color: #fff;
     cursor: pointer;
     z-index: 100;
+  }
+
+  > .greedy-nav__toggle:focus-visible,
+  #theme-toggle > button:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 4px;
   }
 
   .visible-links {
@@ -225,16 +232,19 @@
       }
     }
 
-    #theme-toggle {
-      a {
-        width: 25px;
-        display: flex;
-        justify-content: center;
-        cursor: pointer;
-      }
+    #theme-toggle > button {
+      margin-right: 0;
+      width: 25px;
+      display: flex;
+      justify-content: center;
+      cursor: pointer;
+      background: transparent;
+      border: 0;
+      font: inherit;
     }
 
-    a {
+    a,
+    #theme-toggle > button {
       position: relative;
 
       &:before {
