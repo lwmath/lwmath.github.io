@@ -16,7 +16,7 @@ author_profile: true
 * A view on Liouville Theorems in PDE's [link](http://dx.doi.org/10.13140/RG.2.2.36529.19047)
 * Euler-Lagrange equation for parametric elliptic functional [link](https://sunlimingbit.wordpress.com/2022/03/10/euler-lagrange-equation-for-parametric-elliptic-functional/)
 * Arithmetic–geometric mean [link](https://en.wikipedia.org/wiki/Arithmetic%E2%80%93geometric_mean)
-* What is $\displaystyle\lim_{n\to\infty}\frac1n \left(\text{maximum value of }\sum_{k=1}^n\sin (kx)\right)$ [link](https://math.stackexchange.com/q/4784297)
+* What is $\displaystyle\lim_{n\to\infty}\frac1n \max_{x\in\mathbb R}\sum_{k=1}^n\sin(kx)$ [link](https://math.stackexchange.com/q/4784297)
 * A continuous function with divergent Fourier series [link](https://www.mathcounterexamples.net/continuous-function-with-divergent-fourier-series/)
 * Evans-Krylov theorem [link](https://mathoverflow.net/q/310772)
 * Liouville-type theorems for elliptic problems [link](https://doi.org/10.1016/S1874-5733(07)80005-2)
