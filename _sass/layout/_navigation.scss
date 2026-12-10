@@ -174,156 +174,96 @@
 
 .greedy-nav {
   position: relative;
-  min-width: 250px;
-  background: var(--global-bg-color);
+  font: 600 13px/1.3 $sans-serif;
+  color: var(--global-masthead-link-color);
+
+  @media (max-width: 480px) {
+    width: 100px;
+    margin-inline-start: auto;
+  }
 
   a,
-  #theme-toggle > button {
+  button {
     display: block;
-    margin: 0 1rem;
-    padding: 0.5rem 0;
-    color: var(--global-masthead-link-color);
+    padding: 8px;
+    color: inherit;
     text-decoration: none;
 
-    &:hover {
+    &:hover,
+    &[aria-current="page"] {
       color: var(--global-masthead-link-color-hover);
+    }
+  }
+
+  > .greedy-nav__toggle.hidden {
+    display: none;
+  }
+
+  a:focus-visible,
+  button:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: -2px;
+  }
+
+  button {
+    min-height: 36px;
+    border: 0;
+    border-radius: $border-radius;
+    background: transparent;
+    font: inherit;
+    cursor: pointer;
+
+    &:hover {
+      background: var(--global-thead-color);
     }
   }
 
   > .greedy-nav__toggle {
     position: absolute;
-    height: 2.5rem;
-    right: 0;
-    padding: 0 0.5rem;
-    border: 0;
-    outline: none;
-    background-color: var(--global-base-color);
-    color: #fff;
-    cursor: pointer;
-    z-index: 100;
-  }
-
-  > .greedy-nav__toggle:focus-visible,
-  #theme-toggle > button:focus-visible {
-    outline: 2px solid currentColor;
-    outline-offset: 4px;
+    inset-inline-end: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    padding-inline: 8px 0;
   }
 
   .visible-links {
     display: table;
+    margin: 0 0 0 auto;
+    padding: 0;
 
     li {
       display: table-cell;
       vertical-align: middle;
-
-      &:first-child {
-        font-weight: bold;
-        text-wrap: wrap;
-
-        a {
-          margin-left: 0;
-        }
-      }
-
-      &:last-child {
-        a {
-          margin-right: 0;
-        }
-      }
     }
+  }
 
-    #theme-toggle > button {
-      margin-right: 0;
-      width: 25px;
-      display: flex;
-      justify-content: center;
-      cursor: pointer;
-      background: transparent;
-      border: 0;
-      font: inherit;
-    }
+  > .greedy-nav__toggle:not(.hidden) + .visible-links {
+    margin-inline-end: 57px;
+  }
 
-    a,
-    #theme-toggle > button {
-      position: relative;
-
-      &:before {
-        content: "";
-        position: absolute;
-        left: 0;
-        bottom: 0;
-        height: 4px;
-        background: var(--global-border-color);
-        width: 100%;
-        -webkit-transition: $global-transition;
-        transition: $global-transition;
-        -webkit-transform: scaleX(0);
-            -ms-transform: scaleX(0);
-                transform: scaleX(0); /* hide*/
-      }
-
-      &:hover:before {
-        -webkit-transform: scaleX(1);
-            -ms-transform: scaleX(1);
-                transform: scaleX(1); /* reveal*/
-      }
-    }
+  #theme-toggle > button {
+    width: 36px;
   }
 
   .hidden-links {
     position: absolute;
-    top: 100%;
-    right: 0;
-    margin-top: 15px;
-    padding: 5px;
+    z-index: 1;
+    top: calc(100% + 8px);
+    inset-inline-end: 0;
+    min-width: 152px;
+    margin: 0;
+    padding: 4px;
     border: 1px solid var(--global-border-color);
     border-radius: $border-radius;
-    background: #fff;
-    box-shadow: 0 0 10px rgba(#000, 0.25);
+    background: var(--global-bg-color);
+    box-shadow: $box-shadow;
 
     a {
-      margin: 0;
-      padding: 10px 20px;
-      font-size: $type-size-5;
+      padding: 9px 10px;
+      border-radius: $border-radius;
 
       &:hover {
-        color: var(--global-masthead-link-color-hover);
-        background: var(--global-border-color);
-      }
-    }
-
-    &:before {
-      content: "";
-      position: absolute;
-      top: -11px;
-      right: 10px;
-      width: 0;
-      border-style: solid;
-      border-width: 0 10px 10px;
-      border-color: var(--global-border-color) transparent;
-      display: block;
-      z-index: 0;
-    }
-
-    &:after {
-      content: "";
-      position: absolute;
-      top: -10px;
-      right: 10px;
-      width: 0;
-      border-style: solid;
-      border-width: 0 10px 10px;
-      border-color: #fff transparent;
-      display: block;
-      z-index: 1;
-    }
-
-    li {
-      display: block;
-      border-bottom: 1px solid var(--global-border-color);
-
-      &:last-child {
-        border-bottom: none;
+        background: var(--global-thead-color);
       }
     }
   }

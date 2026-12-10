@@ -25,43 +25,37 @@
   }
 
   &__inner-wrap {
-    @include container;
-    @include clearfix;
-    padding: 0.5em 1em;
-    font-family: $sans-serif-narrow;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    width: min(924px, calc(100% - 88px));
+    min-height: 64px;
+    margin-inline: auto;
 
-    @include breakpoint($x-large) {
-      max-width: $x-large;
+    @media (max-width: 650px) {
+      width: calc(100% - 38px);
+      min-height: 53px;
     }
+  }
+}
 
-    nav {
-      z-index: 10;
-    }
+.masthead .site-wordmark {
+  flex: 0 0 auto;
+  color: var(--global-text-color);
+  font: 400 22px/1.2 Georgia, "Times New Roman", serif;
+  text-decoration: none;
 
-    a {
-      text-decoration: none;
-    }
+  &:hover {
+    color: var(--global-masthead-link-color-hover);
   }
 }
 
 .masthead__menu {
-
-  ul {
-    margin: 0;
-    padding: 0;
-    clear: both;
-    list-style-type: none;
-  }
+  flex: 1 1 0;
+  min-width: 0;
 }
 
 .masthead__menu-item {
-  background-color: var(--global-bg-color);
-  display: block;
-  list-style-type: none;
+  list-style: none;
   white-space: nowrap;
-
-  &--lg {
-    padding-right: 2em;
-    font-weight: 700;
-  }
 }
