@@ -1,11 +1,13 @@
-<ul>
-  {% for pub in site.data.publications.items %}
-    {% if pub.selected == true %}
-      {% include publication-item.html pub=pub %}
-    {% endif %}
-  {% endfor %}
-</ul>
-
-<p>
-  <a href="{{ '/publications/' | relative_url }}">Full publication list</a>
-</p>
+<section class="home-section home-publications" aria-labelledby="selected-publications">
+  <div class="home-section-heading">
+    <h2 id="selected-publications">Selected Publications</h2>
+    <a class="home-section-link" href="{{ '/publications/' | relative_url }}">All publications <span aria-hidden="true">→</span></a>
+  </div>
+  <ul>
+    {% for pub in site.data.publications.items %}
+      {% if pub.selected == true %}
+        {% include publication-item.html pub=pub %}
+      {% endif %}
+    {% endfor %}
+  </ul>
+</section>

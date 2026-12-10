@@ -1,32 +1,51 @@
 ---
 permalink: /
 title: "Academic Homepage"
-author_profile: true
+layout: default
 redirect_from: 
   - /about/
   - /about.html
 ---
 
-<p style="font-size: 0.9em; color: #777; margin-top: -0.4em; margin-bottom: 1.4em;">
-  <strong>Last updated:</strong> {{ site.time | date: "%B %-d, %Y" }}
-</p>
+<main class="academic-home" id="main">
+  <div class="home-width">
+    <section class="home-hero" aria-labelledby="home-name">
+      <div class="home-intro">
+        <div class="home-identity">
+          <h1 id="home-name">Ling Wang <span lang="zh-Hans">汪铃</span></h1>
+          <p class="home-affiliation">Postdoctoral researcher · Bocconi University, Milan</p>
+        </div>
 
-Currently, I am a postdoctoral researcher at Bocconi University in Milan, Italy, working under the supervision of Prof. [Antonio De Rosa](https://dec.unibocconi.eu/people/antonio-de-rosa).
+        <p class="home-bio">I work in <strong>geometric analysis and nonlinear PDEs</strong>, with interests in anisotropic minimal surfaces and Monge–Ampère equations. At Bocconi, I work with <a href="https://dec.unibocconi.eu/people/antonio-de-rosa">Antonio De Rosa</a>.</p>
+        <p class="home-bio">I received my Ph.D. in mathematics from Peking University under the supervision of <a href="https://www.math.pku.edu.cn/jsdw/js_20180628175159671361/z_20180628175159671361/70482.htm">Bin Zhou</a>.</p>
+        <details class="home-dissertation">
+          <summary>Doctoral dissertation</summary>
+          <p><cite>Monge-Ampère type fourth-order equations and applications</cite>. Defended on May 16, 2025.</p>
+        </details>
 
-I received my Ph.D. in mathematics from the School of Mathematical Sciences at Peking University, under the supervision of Prof. [Bin Zhou](https://www.math.pku.edu.cn/jsdw/js_20180628175159671361/z_20180628175159671361/70482.htm). My doctoral dissertation, titled *Monge-Ampère type fourth-order equations and applications*, was successfully defended on May 16, 2025.
+        <div class="home-shortcuts">
+          <a class="home-cv" href="{{ '/files/CV_lw.pdf' | relative_url }}">CV (PDF)</a>
+          <a href="mailto:ling.wang@unibocconi.it">Email</a>
+          <a href="{{ site.author.googlescholar | escape }}">Google Scholar</a>
+          <a href="{{ site.author.orcid | escape }}">ORCID</a>
+        </div>
+      </div>
+      <img class="home-portrait" src="{{ site.author.avatar | prepend: '/images/' | relative_url }}" alt="Ling Wang" width="1618" height="1080">
+    </section>
 
-My research interests lie primarily in **geometric analysis** and **nonlinear PDEs**.
+    {% include selected-publications.html %}
+    {% include upcoming-talks.html %}
 
-My office is **Room 4-A2-FM02, Via Roentgen 1**. You can contact me at <ling.wang@unibocconi.it> or <lwmath@foxmail.com>.
-
-This is my [CV](/files/CV_lw.pdf) (August 2026).
-
-{% include upcoming-talks.html %}
-
-# Selected Publications
-
-{% include selected-publications.html %}
-
+    <section class="home-contact" aria-labelledby="home-contact-heading">
+      <h2 id="home-contact-heading">Contact</h2>
+      <span>Room 4-A2-FM02, Via Roentgen 1</span>
+      <a href="mailto:ling.wang@unibocconi.it">ling.wang@unibocconi.it</a>
+      <a href="mailto:{{ site.author.email | escape }}">{{ site.author.email }}</a>
+      <a href="https://github.com/{{ site.author.github | escape }}">GitHub</a>
+      <a href="{{ site.author.researchgate | escape }}">ResearchGate</a>
+    </section>
+  </div>
+</main>
 
 <!--
 # Publications
