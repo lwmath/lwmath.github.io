@@ -16,7 +16,7 @@ redirect_from:
           <p class="home-affiliation">Postdoctoral researcher · Bocconi University, Milan</p>
         </div>
 
-        <p class="home-bio">I work in <strong>geometric analysis and nonlinear PDEs</strong>, with interests in anisotropic minimal surfaces and Monge–Ampère equations. At Bocconi, I work with <a href="https://dec.unibocconi.eu/people/antonio-de-rosa">Antonio De Rosa</a>.</p>
+        <p class="home-bio">I work in <strong>geometric analysis and nonlinear PDEs</strong>, with interests in minimal surfaces and Monge–Ampère equations. At Bocconi University, I work with <a href="https://dec.unibocconi.eu/people/antonio-de-rosa">Antonio De Rosa</a>.</p>
         <p class="home-bio">I received my Ph.D. in mathematics from Peking University under the supervision of <a href="https://www.math.pku.edu.cn/jsdw/js_20180628175159671361/z_20180628175159671361/70482.htm">Bin Zhou</a>.</p>
         <details class="home-dissertation">
           <summary>Doctoral dissertation</summary>
