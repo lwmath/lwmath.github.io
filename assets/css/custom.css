@@ -334,19 +334,6 @@ main.academic-home#main {
   font-weight: 600;
 }
 
-.home-cv-download {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.45em;
-}
-
-.home-cv-date {
-  color: var(--global-text-color-light);
-  font-size: 0.82em;
-  font-weight: 400;
-  white-space: nowrap;
-}
-
 .academic-home .home-cv {
   padding: 0.35em 0.75em;
   border-radius: 4px;
