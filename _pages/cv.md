@@ -10,7 +10,7 @@ redirect_from:
 
 {% include base_path %}
 
-[Download CV (PDF)]({{ '/files/CV_lw.pdf' | relative_url }}?v={{ site.data.cv.updated }}) (<time datetime="{{ site.data.cv.updated }}">{{ site.data.cv.updated | date: "%B %Y" }}</time>)
+[Download CV (PDF)]({{ '/files/CV_lw.pdf' | relative_url }}?v={{ site.data.cv_download.updated }}) (<time datetime="{{ site.data.cv_download.updated }}">{{ site.data.cv_download.updated | date: "%B %Y" }}</time>)
 
 ## 🏛️ Positions
 * ​**​Postdoctoral Fellow​**​   
