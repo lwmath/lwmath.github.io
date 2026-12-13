@@ -24,7 +24,10 @@ redirect_from:
         </details>
 
         <div class="home-shortcuts">
-          <a class="home-cv" href="{{ '/files/CV_lw.pdf' | relative_url }}">CV (PDF)</a>
+          <span class="home-cv-download">
+            <a class="home-cv" href="{{ '/files/CV_lw.pdf' | relative_url }}">CV (PDF)</a>
+            <time class="home-cv-date" datetime="2026-12">(December 2026)</time>
+          </span>
           <a href="mailto:ling.wang@unibocconi.it">Email</a>
           <a href="{{ site.author.googlescholar | escape }}">Google Scholar</a>
           <a href="{{ site.author.orcid | escape }}">ORCID</a>
