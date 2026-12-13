@@ -14,7 +14,7 @@ redirect_from:
 
 ## 🏛️ Positions
 * ​**​Postdoctoral Fellow​**​   
-  <span class="date">⏳ Sep. 2025-Aug. 2027 (expected)</span>   
+  <span class="date">⏳ Sep. 2025 – Aug. 2028 (expected)</span>   
   📍 Department of Decision Sciences and BIDSA | Bocconi University, Milan, Italy
 
 ## 🎓 Education

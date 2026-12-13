@@ -12,6 +12,25 @@ MAIN_PAGES = ("/", "/cv/", "/publications/", "/talks/", "/teaching/", "/notes/",
 REDIRECTS = {"/cv-json/": "/cv/", "/publication/": "/publications/", "/teachings/": "/teaching/"}
 DEMO_PAGES = ("/archive-layout-with-content/", "/markdown/", "/portfolio/", "/talkmap.html")
 FILE_PREFIXES = ("/files/", "/Teaching/")
+RETIRED_DEMO_ROUTES = (
+    "/portfolio/portfolio-1",
+    "/portfolio/portfolio-2",
+    "/posts/2012/08/blog-post-1",
+    "/posts/2012/08/blog-post-4",
+    "/posts/2013/08/blog-post-2",
+    "/posts/2014/08/blog-post-3",
+    "/publication/2009-10-01-paper-title-number-1",
+    "/publication/2010-10-01-paper-title-number-2",
+    "/publication/2015-10-01-paper-title-number-3",
+    "/publication/2024-02-17-paper-title-number-4",
+    "/talks/2012-03-01-talk-1",
+    "/talks/2013-03-01-tutorial-1",
+    "/talks/2014-02-01-talk-2",
+    "/talks/2014-03-01-talk-3",
+    "/teaching/2014-spring-teaching-1",
+    "/teaching/2015-spring-teaching-1",
+)
+ATOM = "{http://www.w3.org/2005/Atom}"
 
 
 class Page(HTMLParser):
@@ -60,7 +79,31 @@ def audit(site):
             problems.append(f"{route} must redirect to {expected}")
 
     sitemap = ET.parse(site / "sitemap.xml")
-    indexed = {urlsplit(element.text).path for element in sitemap.iter() if element.tag.endswith("}loc")}
+    indexed = [urlsplit(element.text).path for element in sitemap.iter() if element.tag.endswith("}loc")]
+    indexed_paths = {path.rstrip("/") for path in indexed}
+    if len(indexed) != len(indexed_paths):
+        problems.append("The XML sitemap lists duplicate page paths")
+
+    feed = ET.parse(site / "feed.xml")
+    feed_paths = [
+        urlsplit(link.attrib["href"]).path.rstrip("/")
+        for entry in feed.findall(f"{ATOM}entry")
+        for link in entry.findall(f"{ATOM}link")
+        if link.get("rel", "alternate") == "alternate"
+    ]
+    if len(feed_paths) != len(set(feed_paths)):
+        problems.append("The RSS feed lists duplicate post paths")
+
+    for route in RETIRED_DEMO_ROUTES:
+        local = site / route.lstrip("/")
+        if (
+            local.is_file()
+            or local.with_suffix(".html").is_file()
+            or (local / "index.html").is_file()
+            or route in feed_paths
+            or route in indexed_paths
+        ):
+            problems.append(f"Retired template example {route} is still published")
     for route in DEMO_PAGES:
         page = read_page(site, route)
         if route in indexed or "noindex" not in page.meta.get("robots", "").split():
@@ -72,7 +115,10 @@ def audit(site):
         problems.append("The main pages contain no links to the site's resource files")
     if problems:
         raise ValueError("\n".join(problems))
-    print(f"Checked {len(MAIN_PAGES)} main pages, {len(checked_files)} resource files, and {len(REDIRECTS)} redirects.")
+    print(
+        f"Checked {len(MAIN_PAGES)} main pages, {len(checked_files)} resource files, "
+        f"{len(REDIRECTS)} redirects, the feed, and retired examples."
+    )
 
 
 if __name__ == "__main__":

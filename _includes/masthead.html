@@ -5,7 +5,7 @@
     <a class="site-wordmark" href="{{ '/' | relative_url }}">{{ site.name | escape }}</a>
     <div class="masthead__menu">
       <nav id="site-nav" class="greedy-nav" aria-label="Main navigation">
-        <button class="greedy-nav__toggle hidden" type="button" aria-controls="site-menu-overflow">Menu</button>
+        <button class="greedy-nav__toggle hidden" type="button" aria-controls="site-menu-overflow" aria-expanded="false">Menu</button>
         <ul class="visible-links">
           {% for link in site.data.navigation.main %}
             {% if link.url contains 'http' %}
