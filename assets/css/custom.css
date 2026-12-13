@@ -370,8 +370,13 @@ main.academic-home#main {
 .home-section-heading h2 { font-size: clamp(1.35rem, 3vw, 29px); }
 .home-section-link { font-size: 0.85em; font-weight: 600; }
 
-.home-publications ul,
-.academic-home #about-upcoming-talks-list { margin: 0; padding: 0; list-style: none; }
+.home-publications > ul,
+.academic-home #about-upcoming-talks-list {
+  margin: 0;
+  padding: 0;
+  padding-inline-start: clamp(8px, 1.6vw, 18px);
+  list-style: none;
+}
 
 .home-publications .publication-entry {
   display: grid;
