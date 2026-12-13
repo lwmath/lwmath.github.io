@@ -10,11 +10,11 @@ redirect_from:
 
 {% include base_path %}
 
-[Download CV (PDF)]({{ '/files/CV_lw.pdf' | relative_url }})
+[Download CV (PDF)]({{ '/files/CV_lw.pdf' | relative_url }}?v={{ site.data.cv.updated }}) (<time datetime="{{ site.data.cv.updated }}">{{ site.data.cv.updated | date: "%B %Y" }}</time>)
 
 ## 🏛️ Positions
 * ​**​Postdoctoral Fellow​**​   
-  <span class="date">⏳ Sep. 2025-Aug. 2027 (expected)</span>   
+  <span class="date">⏳ Sep. 2025–Aug. 2028 (expected)</span>   
   📍 Department of Decision Sciences and BIDSA | Bocconi University, Milan, Italy
 
 ## 🎓 Education
