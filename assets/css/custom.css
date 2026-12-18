@@ -433,9 +433,11 @@ main.academic-home#main {
 
 .academic-home .home-updated {
   margin: 0 0 1.4em;
-  color: var(--global-text-color-light);
-  font-size: 0.8em;
+  color: var(--global-text-color);
+  font-size: max(0.9em, 14px);
 }
+
+.academic-home .home-updated time { font-weight: 600; }
 
 @media (max-width: 650px) {
   .home-width { width: calc(100% - 38px); }
