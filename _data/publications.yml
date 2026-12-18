@@ -77,6 +77,7 @@ items:
     citation: "Preprint (2026)."
     pdf: "/files/anisotropic_Meeks_Simon_Yau.pdf"
     arxiv: "https://arxiv.org/abs/2606.30098"
+    proof_map: "https://ariahala.github.io/projects/anisotropic-genus.html"
 
   - title: "Local potential and Hölder estimates for the linearized Monge–Ampère equation"
     year: 2025
