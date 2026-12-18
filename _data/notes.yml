@@ -1,0 +1,75 @@
+- title: Research and Expository Notes
+  entries:
+  - title: A two-dimensional anisotropic stable Bernstein theorem under an ellipticity-ratio bound
+    files:
+    - label: PDF
+      url: /files/2d-anisotropic.pdf
+  - title: A two-dimensional proof of Harnack’s inequality
+    note: by ChatGPT
+    files:
+    - label: PDF
+      url: /files/Harnack_GPT.pdf
+  - title: Survey of the Abreu equation and Guillemin boundary problems
+    files:
+    - label: PDF
+      url: /files/Guillemin_survey.pdf
+  - title: A higher-dimensional partial Legendre transform
+    files:
+    - label: PDF
+      url: /files/PLT_HD.pdf
+  - title: The Wiener test and potential estimates for quasilinear elliptic equations
+    files:
+    - label: PDF
+      url: /files/Wiener_test.pdf
+  - title: Boundary Hölder regularity of uniformly elliptic equations with drifts
+    files:
+    - label: PDF
+      url: /files/Boundary_Holder.pdf
+  - title: Bernstein problem
+    files:
+    - label: PDF
+      url: /files/Bernstein_problem.pdf
+  - title: Affine Bernstein problem
+    files:
+    - label: PDF
+      url: /files/Affi_Bern_Prob.pdf
+- title: Calculations and Short Notes
+  entries:
+  - title: The Hessian of support functions on round sphere
+    files:
+    - label: PDF
+      url: /files/Hess_on_Sphere.pdf
+  - title: A calculation for the third fundamental form
+    files:
+    - label: PDF
+      url: /files/3rd_form.pdf
+  - title: An estimate for the Laplacian of Pick invariant
+    files:
+    - label: PDF
+      url: /files/est_Pick.pdf
+- title: Lecture Notes and Exercises
+  entries:
+  - title: Nonlinear Analysis homework
+    files:
+    - label: Exercises I
+      url: /files/exersicesI.pdf
+    - label: Exercises II
+      url: /files/exercisesII.pdf
+    - label: PDF
+      url: /files/Ex_Non_Anal.pdf
+  - title: Navier-Stokes equation
+    note: In Chinese
+    files:
+    - label: PDF
+      url: /files/notes_pde.pdf
+  - title: Abstract algebra II
+    note: In Chinese
+    files:
+    - label: PDF
+      url: /files/notes_ab_al.pdf
+  - title: Topics in Geometry homework
+    files:
+    - label: Homework 1
+      url: /files/homework1.pdf
+    - label: Homework 2
+      url: /files/homework2.pdf

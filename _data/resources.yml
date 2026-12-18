@@ -1,0 +1,36 @@
+- title: Geometric Analysis and Geometric Measure Theory
+  entries:
+  - title: Equivalence of intrinsic and extrinsic area bounds for minimal surfaces
+    url: https://arxiv.org/abs/2605.06468v1
+  - title: Paul Minter's Regularity Techniques in Geometric Measure Theory
+    url: https://minterscompactness.wordpress.com/wp-content/uploads/2024/12/reg-in-gmt-notes.pdf
+    pdf: true
+  - title: Leon Simon's Introduction to Geometric Measure Theory
+    url: /files/Simon_GMT.pdf
+    pdf: true
+  - title: Phase transitions, minimal surfaces, and a conjecture of de Giorgi
+    url: https://dx.doi.org/10.4310/CDM.2009.v2009.n1.a3
+  - title: Bernstein theorems for nonlinear geometric PDEs
+    url: https://doi.org/10.3934/cpaa.2024072
+  - title: Euler-Lagrange equation for parametric elliptic functional
+    url: https://sunlimingbit.wordpress.com/2022/03/10/euler-lagrange-equation-for-parametric-elliptic-functional/
+- title: Elliptic PDEs and Regularity Theory
+  entries:
+  - title: The work of Luis Caffarelli on fully nonlinear elliptic PDEs
+    url: https://doi.org/10.1090/bull/1862
+  - title: A view on Liouville Theorems in PDE's
+    url: https://doi.org/10.13140/RG.2.2.36529.19047
+  - title: Evans-Krylov theorem
+    url: https://mathoverflow.net/q/310772
+  - title: Liouville-type theorems for elliptic problems
+    url: https://doi.org/10.1016/S1874-5733(07)80005-2
+- title: Problems and Counterexamples
+  entries:
+  - title: Arithmetic–geometric mean
+    url: https://en.wikipedia.org/wiki/Arithmetic%E2%80%93geometric_mean
+  - title: What is $\displaystyle\lim_{n\to\infty}\frac1n \max_{x\in\mathbb R}\sum_{k=1}^n\sin(kx)$
+    url: https://math.stackexchange.com/q/4784297
+  - title: A continuous function with divergent Fourier series
+    url: https://www.mathcounterexamples.net/continuous-function-with-divergent-fourier-series/
+  - title: $\displaystyle\int\frac{\sin(nx) \sin x}{1-\cos x}\,\mathrm{d}x$ by elementary methods
+    url: https://math.stackexchange.com/q/1636667

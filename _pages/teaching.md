@@ -17,9 +17,11 @@ author_profile: true
       <h2 id="{{ section.id }}">{{ section.title }}</h2>
       <div class="teaching-courses">
         {% for course in section.courses %}
-          <article class="teaching-course"{% if course.anchor %} id="{{ course.anchor }}"{% endif %}>
+          {% assign course_id = course.title | append: '-' | append: course.term | slugify %}
+          {% assign course_id = course.anchor | default: course_id %}
+          <article class="teaching-course" id="{{ course_id }}">
             <div class="teaching-course-info">
-              <h3>{{ course.title }}</h3>
+              <h3><a href="#{{ course_id }}">{{ course.title }}</a></h3>
               <p class="teaching-term">{{ course.term }}</p>
             </div>
 
@@ -29,20 +31,28 @@ author_profile: true
                   <a class="teaching-primary" href="{{ course.primary.url | relative_url }}">{{ course.primary.label }}</a>
                 {% endif %}
                 {% if course.materials %}
-                  <dl class="teaching-materials">
+                  <div class="teaching-materials">
                     {% for group in course.materials %}
-                      <div class="teaching-material-group">
-                        <dt>{{ group.title }}</dt>
-                        <dd>
-                          <ul>
-                            {% for link in group.links %}
-                              <li><a href="{{ link.url | relative_url }}">{{ link.label }}</a></li>
-                            {% endfor %}
-                          </ul>
-                        </dd>
-                      </div>
+                      {% capture material_links %}
+                        <ul>
+                          {% for link in group.links %}
+                            <li><a href="{{ link.url | relative_url }}">{{ link.label }}</a></li>
+                          {% endfor %}
+                        </ul>
+                      {% endcapture %}
+                      {% if group.links.size > 3 %}
+                        <details class="teaching-fold">
+                          <summary>{{ group.title }} ({{ group.links.size }})</summary>
+                          {{ material_links }}
+                        </details>
+                      {% else %}
+                        <div class="teaching-material-group">
+                          <strong>{{ group.title }}</strong>
+                          {{ material_links }}
+                        </div>
+                      {% endif %}
                     {% endfor %}
-                  </dl>
+                  </div>
                 {% endif %}
               </div>
             {% endif %}
