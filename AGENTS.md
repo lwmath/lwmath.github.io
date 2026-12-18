@@ -115,7 +115,7 @@ _pages/about.md
 
 The homepage currently contains:
 
-- automatic last-updated date using `site.time`
+- manual site update date from `_data/profile.yml`
 - short biography
 - CV link
 - automatically generated Upcoming Talks
@@ -499,15 +499,10 @@ Avoid adding plugins merely to solve something that can be done with Liquid, HTM
 
 ## 12. Last updated date
 
-The homepage currently uses:
-
-```liquid
-{{ site.time | date: "%B %-d, %Y" }}
-```
-
-This means the displayed date is the site build time.
-
-That behavior is intentional unless explicitly changed.
+The homepage displays `site_updated` from `_data/profile.yml` below Contact.
+Set it manually in YYYY-MM-DD format for substantive content updates.
+Leave it unchanged for routine uploads, file replacements, formatting, and builds.
+Keep `cv_updated` independent. The footer copyright year remains automatic.
 
 Remember that `_config.yml` currently uses:
 

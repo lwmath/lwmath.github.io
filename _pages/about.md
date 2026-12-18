@@ -47,5 +47,8 @@ redirect_from:
       <a href="https://github.com/{{ site.author.github | escape }}">GitHub</a>
       <a href="{{ site.author.researchgate | escape }}">ResearchGate</a>
     </section>
+    {% if site.data.profile.site_updated %}
+      <p class="home-updated">Site last updated <time datetime="{{ site.data.profile.site_updated | escape }}">{{ site.data.profile.site_updated | date: "%B %-d, %Y" }}</time></p>
+    {% endif %}
   </div>
 </main>
